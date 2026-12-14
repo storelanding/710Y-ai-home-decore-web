@@ -1,0 +1,89 @@
+{
+  "appName": "AI House Design & Remodel",
+  "tagline": "AI House Design & Remodel",
+  "description": "House Design & Remodel helps you refresh your living spaces with stylish interior ideas, creative decoration concepts, and smart home visualization tools. Redesign your rooms and discover inspiration for your perfect dream home.\n\n🏠 Discover Beautiful Interior Styles\n\nExplore inspiring home decoration themes for every type of space.\n\n🔹 Modern and luxury interiors\n🔹 Minimal and cozy room aesthetics\n🔹 Scandinavian and Japanese-inspired styles\n🔹 Classic and elegant home concepts\n\nFind ideas for bedrooms, kitchens, living rooms, bathrooms, and more.\n\n🌿 Design Outdoor Spaces & Gardens\n\nCreate relaxing outdoor environments with creative landscaping inspiration.\n\n🔹 Backyard and patio decoration ideas\n🔹 Home garden planning concepts\n🔹 Outdoor furniture inspiration\n🔹 Cozy outdoor living styles\n\nVisualize beautiful outdoor transformations with ease.\n\n📸 Upload Your Room Photo\n\nSimply upload a picture of your room and explore fresh makeover possibilities. Experiment with different layouts, styles, and decoration ideas to see how your home could look before making changes.\n\n🎨 Smart Room Makeover Tools\n\nPersonalize and improve your designs with easy editing features.\n\n🔹 Compare before and after room transformations\n🔹 Try multiple decoration themes instantly\n🔹 Remove unwanted objects from photos\n🔹 Enhance image details and room appearance\n🔹 Apply filters and visual adjustments\n🔹 Save and share your favorite room concepts\n\nBring your creative ideas to life and explore endless home styling possibilities.\n\n💾 Save & Manage Your Projects\n\nKeep your favorite designs organized in one convenient place.\n\n🔹 Store makeover inspirations\n🔹 Access previous room designs anytime\n🔹 Build your own decor inspiration library\n🔹 Share ideas with friends and family\n\nPerfect for home renovation planning or everyday decorating inspiration.\n\n💡 Personalized Decor Inspiration\n\nGet smart suggestions that match your personal taste and room style.\n\n🔹 Recommended colors and decoration themes\n🔹 Style ideas tailored to your space\n🔹 Inspiration for modern and functional living\n\nCreate a home environment that feels stylish, comfortable, and uniquely yours.\n\nThis House Design & Remodel always needs your recommendation and feedback to be immensely improved. We’d like to receive further suggestions from our beloved users with a deep sincerity. Thank you very much ❤️",
+  "features": [
+    "Room photo redesign",
+    "Before and after comparison",
+    "Indoor and outdoor ideas",
+    "Personalized colors and decor",
+    "Creative themes",
+    "Interior styles",
+    "Object removal",
+    "Image adjustments",
+    "Project library",
+    "Sharing"
+  ],
+  "languages": [
+    "en"
+  ],
+  "companyName": "MediaZcloud",
+  "companyAddress": "",
+  "contactEmail": "media.zclouds@gmail.com",
+  "dataCollected": "",
+  "thirdParties": [
+    "Google AdMob",
+    "AppLovin MAX",
+    "Meta Audience Network",
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring",
+    "Firebase Authentication"
+  ],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.homedecor.interiordesign.roomplanner.studio",
+  "packageName": "com.homedecor.interiordesign.roomplanner.studio",
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": null,
+  "images": [
+    {
+      "file": "assets/img/app-icon.webp",
+      "source": "store",
+      "providedBy": "PM",
+      "feature": "App icon"
+    },
+    {
+      "file": "assets/img/screenshot-01.webp",
+      "source": "store",
+      "providedBy": "PM",
+      "feature": "Room photo redesign"
+    },
+    {
+      "file": "assets/img/screenshot-02.webp",
+      "source": "store",
+      "providedBy": "PM",
+      "feature": "Before and after comparison"
+    },
+    {
+      "file": "assets/img/screenshot-03.webp",
+      "source": "store",
+      "providedBy": "PM",
+      "feature": "Indoor and outdoor ideas"
+    },
+    {
+      "file": "assets/img/screenshot-04.webp",
+      "source": "store",
+      "providedBy": "PM",
+      "feature": "Personalized colors and decor"
+    },
+    {
+      "file": "assets/img/screenshot-05.webp",
+      "source": "store",
+      "providedBy": "PM",
+      "feature": "Creative themes"
+    },
+    {
+      "file": "assets/img/screenshot-06.webp",
+      "source": "store",
+      "providedBy": "PM",
+      "feature": "Interior styles"
+    }
+  ]
+}
